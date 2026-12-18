@@ -46,8 +46,19 @@ nav .scroll a:hover{color:var(--ink);border-color:var(--ink)}
 
 <style>
 .hero{padding-top:clamp(32px,5vw,64px)}
-.org{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-top:22px;margin-bottom:8px;border-top:1px solid var(--rule);color:var(--mute);font-size:15px}
-.org img{width:auto;opacity:.9}.org img[src*=santpau]{height:34px}.org img[src*=bellvitge]{height:28px}
+.org{margin:8px 0 4px;padding-top:28px;border-top:1px solid var(--rule)}
+.ol{color:var(--mute);font-size:15px;margin-bottom:18px}
+.sky{--h:clamp(52px,8vw,104px);display:flex;align-items:flex-end;max-width:1240px}
+.sky img{height:var(--h);width:auto;flex:none;display:block;opacity:.92}
+.seg{flex:1;min-width:0;margin:0 0 calc(var(--h)*.0175);border-bottom:max(1.5px,calc(var(--h)*.018)) solid rgba(255,255,255,.85);padding:0 clamp(8px,1.5vw,18px) 10px;display:grid;gap:1px}
+.seg.r{text-align:right}
+.seg b,.seg i{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg b{font-family:"Barlow Condensed",sans-serif;font-size:clamp(15px,1.7vw,22px);font-weight:600;line-height:1.15}
+.seg i{font-style:normal;color:var(--mute);font-size:clamp(12px,1.2vw,14px)}
+.seg .md,.seg .sh{display:none}
+.olm{display:none}
+@media(max-width:1300px){.seg .lg{display:none}.seg .md{display:inline}}
+@media(max-width:560px){.sky{--h:46px}.seg .md,.seg i{display:none}.seg .sh{display:inline}.seg b{font-size:16px}.olm{display:inline}}
 .hero .ed{color:var(--mute);margin-bottom:8px}
 .hero h1{font-size:clamp(56px,11vw,150px);font-weight:700;line-height:.9}
 .hero .sub{font-size:clamp(18px,2vw,21px);max-width:46ch;margin:18px 0 28px}
@@ -70,7 +81,15 @@ nav .scroll a:hover{color:var(--ink);border-color:var(--ink)}
 <div class="kc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg><div><strong>Sant Pau, Barcelona</strong><span>Aulas de simulación</span></div></div>
 <div class="kc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.3c3 .2 5.5 2.4 5.5 5.7"/></svg><div><strong>20 plazas</strong><span>Grupos de 3 o 4 alumnos</span></div></div>
 </div>
-<div class="org"><span>Organizan los servicios de Medicina Intensiva de</span><img src="logo-santpau.png" alt="Hospital de la Santa Creu i Sant Pau" height="34"><img src="logo-bellvitge.png" alt="Hospital Universitari de Bellvitge" height="28"></div>
+<div class="org">
+<p class="ol">Organizan<span class="olm"> los servicios de Medicina Intensiva de</span></p>
+<div class="sky">
+<img src="dib-santpau.png" alt="Dibujo de línea del recinto modernista de Sant Pau" width="346" height="200">
+<p class="seg"><b><span class="lg">Hospital de la Santa Creu i Sant Pau</span><span class="md">Hospital de Sant Pau</span><span class="sh">Sant Pau</span></b><i><span class="sv">Servicio de </span>Medicina Intensiva</i></p>
+<p class="seg r"><b><span class="lg">Hospital Universitari de Bellvitge</span><span class="md">Hospital de Bellvitge</span><span class="sh">Bellvitge</span></b><i><span class="sv">Servicio de </span>Medicina Intensiva</i></p>
+<img src="dib-bellvitge.png" alt="Dibujo de línea del Hospital de Bellvitge" width="346" height="200">
+</div>
+</div>
 <div class="cta"><a class="btn" href="#inscripcion">Inscribirme</a><a class="btn ghost" href="#programa">Ver el programa</a></div>
 </div></header>
 
